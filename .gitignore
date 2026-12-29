@@ -1,0 +1,47 @@
+# OS & editors
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# .NET / EF Core
+**/bin/
+**/obj/
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+**/*.log
+*.nupkg
+*.snupkg
+*.dbmdl
+*.jfm
+PublishProfiles/
+
+# Secrets & local configs (keep appsettings.Example.json)
+**/appsettings.json
+**/appsettings.Development.json
+**/appsettings.Local.json
+.env
+.env.*
+!.env.example
+
+# Runtime & uploaded files
+Hospital_Management_API/Hospital_Management_API/PrivateStorage/LabReports/*
+!Hospital_Management_API/Hospital_Management_API/PrivateStorage/LabReports/.gitkeep
+Hospital_Management_API/Hospital_Management_API/wwwroot/uploads/*
+!Hospital_Management_API/Hospital_Management_API/wwwroot/uploads/.gitkeep
+Hospital_Management_API/Hospital_Management_API/wwwroot/images/profiles/*
+!Hospital_Management_API/Hospital_Management_API/wwwroot/images/profiles/.gitkeep
+
+# Angular / Node
+Hospital_Frontend/node_modules/
+Hospital_Frontend/dist/
+Hospital_Frontend/.angular/
+Hospital_Frontend/build_out.txt
+Hospital_Frontend/.env*
+npm-debug.log*
+yarn-error.log*
